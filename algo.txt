@@ -1,0 +1,29 @@
+algorithme:analyse-phrase
+variable:longueur,mot,voyelle,entier
+caractere:caractere
+debut
+ecrire('saisir la phrase')
+lire(caractere)
+Tant que (caractere=!" ") Faire
+        
+longueur<- longueur+1
+
+Si (caractere=' ') Alors
+    mots<- mots+1
+
+    
+Finsi
+
+Si (caractere='a' ou caractere='o' ou caractere='i' ou caractere='e' ou caractere='u' ) Alors
+    voyelle<-voyelles+1
+    
+Finsi
+FinFaire
+
+lire(caractere)
+
+Afficher ("le nombre de mots est de:"  mot)
+Afficher ("la longueur: " longueur)
+Afficher ("le nombre de voyelle est:" voyelle)
+
+fin
